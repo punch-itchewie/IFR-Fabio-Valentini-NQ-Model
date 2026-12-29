@@ -2,6 +2,8 @@
 
 2024 Q2 development comparison against IFR Fabio v0.2.
 
+![IFR Fabio v0.3 results map](results-map.png)
+
 ## Headline results
 
 - 17 completed long trades: 9 wins, 8 losses
